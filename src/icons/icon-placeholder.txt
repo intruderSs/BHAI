@@ -1,0 +1,14 @@
+# Icon Placeholders
+
+Replace these files with actual PNG icons:
+
+- icon16.png (16x16 pixels)
+- icon48.png (48x48 pixels) 
+- icon128.png (128x128 pixels)
+
+You can create icons using:
+- Online icon generators
+- Design tools like Figma, Sketch, or Photoshop
+- Icon libraries like Feather Icons, Heroicons, etc.
+
+For now, the extension will work without custom icons (Chrome will use default).

@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "JIRA Test Case Generator",
+  "version": "1.0.0",
+  "description": "Generate test cases from JIRA acceptance criteria using AI",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting",
+    "contextMenus"
+  ],
+  "host_permissions": [
+    "*://*.atlassian.net/*",
+    "*://*.jira.com/*",
+    "*://*.mcas.ms/*",
+    "https://api.openai.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "JIRA Test Case Generator"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.atlassian.net/*", "*://*.jira.com/*", "*://*.mcas.ms/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["injected.js"],
+      "matches": ["*://*.atlassian.net/*", "*://*.jira.com/*", "*://*.mcas.ms/*"]
+    }
+  ]
+}
